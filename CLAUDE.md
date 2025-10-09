@@ -93,6 +93,19 @@ When adding shadcn/ui components, they will be placed in `src/components/ui/` ba
 - Lucide icons
 - CSS variables for theming
 
+### Component Naming Conventions
+
+- Use PascalCase for all component names (e.g., `AppLayout`, `AppSidebar`, `ChildrenPage`)
+- Always use `const` with arrow functions and `export default`:
+  ```typescript
+  const ComponentName = () => {
+    return <div>Content</div>;
+  };
+
+  export default ComponentName;
+  ```
+- Keep components simple and minimal
+
 ## Git Commit Conventions
 
 - Use conventional commit format: `type: description`
